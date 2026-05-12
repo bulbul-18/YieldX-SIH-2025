@@ -1,0 +1,64 @@
+ignore node_modules
+.DS_Store
+.env    
+.vscode
+npm-debug.log
+dist
+build
+coverage
+.idea
+*.log
+*.sqlite
+*.sqlite3
+uploads
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+yarn-error.log
+
+# Optional npm cache directory
+.npm
+.eslintcache
+.next
+.nuxt
+.cache
+
+# Optional REPL history
+.node_repl_history
+*.tsbuildinfo
+
+# Mac system files
+*.DS_Store
+Thumbs.db
+Desktop.ini
+# Windows system files
+ehthumbs.db
+# IDEs and editors
+.vscode/
+.history/
+.idea/
+*.suo
+
+# Logs
+logs
+*.log
+pids
+*.pid
+
+
+*.seed
+*.pid.lock
+lib-cov
+
+# ignore node modules
+node_modules/
+jspm_packages/
+
+# TypeScript
+*.tsbuildinfo
+# Optional npm cache directory
+.npm
+.eslintcache    
+
+

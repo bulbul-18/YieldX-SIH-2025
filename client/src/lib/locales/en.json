@@ -1,0 +1,159 @@
+
+{
+  "nav": {
+    "brand": "YieldX",
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "inputForm": "Input Form",
+    "kisanAI": "Kisan AI",
+    "login": "Login",
+    "signUp": "Sign Up"
+  },
+  "landing": {
+    "title": "Smart Crop Yield & Farmer Decision Support",
+    "tagline": "Smart Farming. Smarter Decisions.",
+    "cta": "Try Now",
+    "features": {
+      "title": "Key Innovations",
+      "headline": "Advanced AI for Modern Farming",
+      "subheadline": "Leverage cutting-edge technology to predict, analyze, and optimize your agricultural output.",
+      "feature1Title": "Yield + Profitability",
+      "feature1Description": "Predict crop yields and profitability with high accuracy.",
+      "feature2Title": "Weather-aware Advisories",
+      "feature2Description": "Get recommendations based on real-time weather data.",
+      "feature3Title": "Pest/Disease Alerts",
+      "feature3Description": "Early warnings to protect your crops from threats.",
+      "feature4Title": "Sustainability Score",
+      "feature4Description": "Measure and improve your farm's environmental impact."
+    },
+    "howItWorks": {
+      "title": "How It Works",
+      "description": "Simple steps to revolutionize your farming decisions.",
+      "step1Title": "Input Your Data",
+      "step1Description": "Tell us about your crop, location, and farming conditions. Our system will auto-detect your location for accurate local insights.",
+      "step2Title": "AI Analysis",
+      "step2Description": "Our advanced algorithms analyze weather patterns, soil conditions, and market trends to generate personalized recommendations.",
+      "step3Title": "Smart Decisions",
+      "step3Description": "Receive actionable insights, yield predictions, and profitability forecasts to optimize your farming strategy."
+    },
+    "why": {
+      "title": "Why Farmers Need This Tool",
+      "description": "Tackling the biggest challenges in modern agriculture with data-driven solutions.",
+      "challenge1Title": "Weather Uncertainty",
+      "challenge1Description": "Unpredictable weather can ruin crops and impact your bottom line.",
+      "challenge2Title": "Low Profit Margins",
+      "challenge2Description": "Market fluctuations and high input costs make profitability a constant challenge.",
+      "challenge3Title": "Pest & Disease Risks",
+      "challenge3Description": "Early detection is crucial to prevent widespread crop damage and loss.",
+      "challenge4Title": "Suboptimal Yields",
+      "challenge4Description": "Without precise data, you might not be getting the most out of your land."
+    },
+    "benefits": {
+      "title": "Benefits for Farmers",
+      "benefit1Title": "Higher Yield",
+      "benefit1Description": "Optimize planting and treatment for maximum output.",
+      "benefit2Title": "Smarter Water Use",
+      "benefit2Description": "AI-driven irrigation advice to conserve water and reduce costs.",
+      "benefit3Title": "Better Market Decisions",
+      "benefit3Description": "Forecast profitability to choose the most lucrative crops.",
+      "benefit4Title": "Sustainable Farming",
+      "benefit4Description": "Improve your sustainability score with eco-friendly practices."
+    },
+    "news": {
+      "title": "📰 Latest Farmer News",
+      "headline1": "Govt announces new subsidy scheme for organic fertilizers",
+      "headline2": "Weather experts predict a drier monsoon season in northern states",
+      "headline3": "New drone technology set to revolutionize pesticide spraying",
+      "headline4": "Corn prices surge globally amid supply chain concerns",
+      "mockDisclaimer": "(News section is a mock-up with sample data)"
+    },
+    "testimonials": {
+      "title": "Stories From the Field",
+      "quote1": "YieldX transformed my farm. My wheat yield is up 20% and I'm saving on water. It's a game-changer!",
+      "quote2": "The pest alerts saved my entire soybean crop this season. I got a notification three days before I would have noticed myself."
+    },
+    "finalCta": {
+      "title": "Empowering Farmers with AI-driven Decisions.",
+      "button": "Get Started Now"
+    }
+  },
+  "dashboard": {
+    "title": "Farmer Dashboard",
+    "inputData": "Input Data",
+    "predictedYield": "Predicted Yield",
+    "profitability": "Profitability",
+    "sustainabilityScore": "Sustainability Score",
+    "recommendations": "Recommendations",
+    "recommendationText": "Increase nitrogen by 5% for next growth cycle.",
+    "yieldLabel": "Yield",
+    "fertilizerLabel": "Fertilizer",
+    "rainfallLabel": "Rainfall",
+    "profitLabel": "Profit",
+    "yieldVsFertilizer": "Yield vs. Fertilizer Usage",
+    "yieldVsFertilizerDescription": "Monthly yield and fertilizer application.",
+    "lowRisk": "Low Risk",
+    "rainfallVsYield": "Rainfall vs. Yield Trend",
+    "rainfallVsYieldDescription": "Track yield against rainfall over time.",
+    "moderateRisk": "Moderate Risk: Lower than average rainfall expected.",
+    "profitComparison": "Profit Comparison of Alternative Crops",
+    "profitComparisonDescription": "Potential profitability from different crop choices.",
+    "highRisk": "High Risk: Market volatility for Soybeans."
+  },
+  "input": {
+    "title": "Input Crop Data",
+    "backToDashboard": "Back to Dashboard",
+    "cardTitle": "Enter Crop and Environmental Data",
+    "crop": "Crop",
+    "season": "Season",
+    "state": "State",
+    "area": "Area (hectares)",
+    "annual_rainfall": "Annual Rainfall (mm)",
+    "fertilizer": "Fertilizer (kg/ha)",
+    "pesticide": "Pesticide (l/ha)",
+    "submit": "Submit Data",
+    "submitting": "Submitting..."
+  },
+  "kisanAI": {
+    "title": "Welcome to FasalMitra",
+    "description": "Your personal AI assistant for all farming queries.",
+    "placeholder": "Ask a question about crops, weather, or soil...",
+    "thinking": "FasalMitra is thinking...",
+    "example1": "Best fertilizer for wheat in Punjab?",
+    "example2": "How to treat leaf rust on my crops?",
+    "example3": "Best time to plant corn in Haryana?",
+    "example4": "Tell me about drip irrigation methods."
+  },
+  "login": {
+    "title": "Welcome Back",
+    "description": "Log in to your YieldX account to access your dashboard.",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Log In",
+    "submitting": "Logging In...",
+    "noAccount": "Don't have an account?",
+    "signUp": "Sign up"
+  },
+  "signup": {
+    "title": "Create an Account",
+    "description": "Join YieldX and start making smarter farming decisions.",
+    "fullName": "Full Name",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Create Account",
+    "submitting": "Creating Account...",
+    "hasAccount": "Already have an account?",
+    "logIn": "Log in"
+  },
+  "footer": {
+    "title": "YieldX",
+    "tagline": "Smart Farming. Smarter Decisions.",
+    "linksTitle": "Quick Links",
+    "linkHome": "Home",
+    "linkDashboard": "Dashboard",
+    "linkInput": "Input Form",
+    "linkKisanAI": "Kisan AI",
+    "connectTitle": "Connect With Us",
+    "email": "contact@yieldx.com",
+    "copyright": "YieldX. All Rights Reserved."
+  }
+}
